@@ -832,11 +832,12 @@ p#description-solucoes-header {
     text-align: justify;
 
     display: -webkit-box;
+    -webkit-box-orient: vertical;
     line-clamp: 13;
     -webkit-line-clamp: 13;
-    -webkit-box-orient: vertical;
     overflow: hidden;
     text-overflow: ellipsis;
+    overflow-wrap: break-word;
 }
 
 div#contact-metd-sl {
@@ -1211,10 +1212,10 @@ span#help-btn {
     padding: 6px;
     border-radius: 5px;
 
-    user-select: none;         /* Padrão */
-    -webkit-user-select: none; /* Safari */
-    -moz-user-select: none;    /* Firefox */
-    -ms-user-select: none;     /* IE/Edge */
+    user-select: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
 }
 
 span#help-btn:hover {
@@ -1228,10 +1229,10 @@ span#close-btn {
     padding: 6px;
     border-radius: 5px;
 
-    user-select: none;         /* Padrão */
-    -webkit-user-select: none; /* Safari */
-    -moz-user-select: none;    /* Firefox */
-    -ms-user-select: none;     /* IE/Edge */
+    user-select: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
 }
 
 span#close-btn:hover {
@@ -1246,10 +1247,10 @@ span#close-help-btn {
     padding: 6px;
     border-radius: 5px;
 
-    user-select: none;         /* Padrão */
-    -webkit-user-select: none; /* Safari */
-    -moz-user-select: none;    /* Firefox */
-    -ms-user-select: none;     /* IE/Edge */
+    user-select: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
 }
 
 span#close-help-btn:hover {
@@ -1261,7 +1262,7 @@ span#close-help-btn:hover {
 div.modal-auto-form {
     display: flex;
     flex-flow: row nowrap;
-    justify-content: space-between;
+    justify-content: flex-start;
     gap: 40px;
     padding: 30px;
     height: calc(100% - 100px);
@@ -1283,7 +1284,7 @@ div.modal-auto-preview {
     padding: 25px;
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    justify-content: flex-start;
 }
 
 div.modal-auto-form input,
@@ -1340,7 +1341,7 @@ div.modal-auto-form textarea:focus {
 
 #auto-submit-btn:hover {
     background-color: var(--button-blue-hover);
-    
+
     cursor: pointer;
     transition: .1s;
 }
@@ -1375,15 +1376,18 @@ div.modal-auto-form select option[value=""] {
 #auto-how {
     display: flex;
     flex-flow: column nowrap;
-    justify-content: flex-start;
-    width: 100%;
     height: 100%;
+    min-height: fit-content;
+    overflow: visible;
+    padding-bottom: 16px;
+    justify-content: space-between;
+    gap: 60px;
 }
 
 #auto-how-header {
     display: flex;
     flex-flow: column nowrap;
-    justify-content: space-between;
+    justify-content: flex-start;
 }
 
 #auto-how-opt {
@@ -1394,7 +1398,16 @@ div.modal-auto-form select option[value=""] {
 }
 
 #auto-how-txt {
-    padding-top: 20px;
+    height: auto;
+    overflow: visible;
+}
+
+span#bottom-auto-info {
+    justify-self: flex-end;
+}
+
+span#info-icon {
+    user-select: none;
 }
 
 /* RODAPÉ */
@@ -1647,6 +1660,61 @@ Celulares padrão          Smartphones na vertical                     ≤ 575px
         -moz-user-select: none;    /* Firefox */
         -ms-user-select: none;     /* IE/Edge */
     }
+
+    /* === SOLUÇÕES - TELA 2 === */
+
+    div.showcase-container {
+        flex-direction: column;
+
+        margin-left: calc(20px * -1);
+        margin-right: calc(20px * 1);
+        margin-top: calc(20px * -1);
+        
+        width: calc(100% + (20px * 2));
+
+        height: 750px;
+        background-color: #e7e7e7;
+        border: none;
+        border-radius: 0px 0px 20px 20px;
+        overflow: hidden;
+    }
+
+    div.showcase-header > div.img-sl {
+        width: 100%;
+        height: 350px;
+    }
+
+    div.showcase-right {
+        flex-direction: row;
+        gap: 20px;
+    }
+
+    p#description-solucoes-header {
+        margin-top: 10px;
+
+        width: 100%;
+
+        line-clamp: 20;
+        -webkit-line-clamp: 20;
+    }
+
+    div#contact-metd-sl {
+        flex-direction: column !important;
+        gap: 10px;
+        background-color: #fff;
+        border: none;
+        height: 280px;
+        align-self: flex-end;
+    }
+
+    div#contact-metd-sl-txt {
+        justify-content: center;
+        gap: 10px;
+    }
+
+    div#contact-metd-sl-txt > h1 {
+        font-size: x-large;
+    }
 }
 
 @media screen and (max-width: 991px) {
@@ -1660,12 +1728,25 @@ Celulares padrão          Smartphones na vertical                     ≤ 575px
 
     div.modal-auto-form {
         flex-direction: column;
+        gap: 24px;
         overflow-y: auto;
-        padding: 20px;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    div.modal-auto-form form {
+        flex: none;
     }
 
     div.modal-auto-preview {
-        height: 100%;
+        flex: none;
+        flex-shrink: 0;
+        height: auto;
+        min-height: fit-content;
+        overflow: visible;
+    }
+
+    div#auto-how-header > hr#linha-quebra {
+        margin: 0 0 10px 0;
     }
 
     /* BODY */

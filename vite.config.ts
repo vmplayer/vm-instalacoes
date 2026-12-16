@@ -5,9 +5,9 @@ export default defineConfig({
   build: {
     rollupOptions: {
       input: {
-        main: resolve(__dirname, 'index.html'),
-        solucoes: resolve(__dirname, 'src/pages/solucoes.html'),
-        conhecaTecnico: resolve(__dirname, 'src/pages/conheca-o-tecnico.html')
+        main: resolve(import.meta.dirname, 'index.html'),
+        solucoes: resolve(import.meta.dirname, 'src/pages/solucoes.html'),
+        conhecaTecnico: resolve(import.meta.dirname, 'src/pages/conheca-o-tecnico.html')
       }
     }
   }

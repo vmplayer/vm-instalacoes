@@ -58,19 +58,21 @@ export class Modal {
                                     <span class="material-symbols-outlined" id="close-help-btn">close</span>
                                 </span>
                                 <hr id="linha-quebra">
+                                <div id="auto-how-txt">
+                                    <h2>1. Selecione o Serviço</h2>
+                                    <p>Navegue pelas nossas soluções especializadas em instalações e manutenções e escolha exatamente o que você precisa para o seu projeto.</p>
+                                    <br>
+                                    <h2>2. Informe os Dados no Modal</h2>
+                                    <p>Insira seu nome, cidade e descreva brevemente o seu problema ou necessidade no nosso sistema inteligente de triagem.</p>
+                                    <br>
+                                    <h2>3. Pronto, Fale Conosco</h2>
+                                    <p>O sistema formata o seu pedido automaticamente e te conecta direto com o nosso técnico pelo WhatsApp para agilizar o orçamento.</p>
+                                </div>
                             </div>
-                            <div id="auto-how-txt">
-                                <h2>1. Selecione o Serviço</h2>
-                                <p>Navegue pelas nossas soluções especializadas em instalações e manutenções e escolha exatamente o que você precisa para o seu projeto.</p>
-                                <br>
-                                <h2>2. Informe os Dados no Modal</h2>
-                                <p>Insira seu nome, cidade e descreva brevemente o seu problema ou necessidade no nosso sistema inteligente de triagem.</p>
-                                <br>
-                                <h2>3. Pronto, Fale Conosco</h2>
-                                <p>O sistema formata o seu pedido automaticamente e te conecta direto com o nosso técnico pelo WhatsApp para agilizar o orçamento.</p>
-                                <br><br>
-                                <strong><span class="material-symbols-outlined" id="info-icon">info</span></strong><br>
-                                <p><i>Quando pressionar o botão de <strong>"Iniciar Atendimento"</strong>, o <strong>WhatsApp será aberto com uma mensagem pronta</strong>, utilizando todos os dados preenchidos acima.<i></p>
+                                <span id="bottom-auto-info">
+                                    <strong><span class="material-symbols-outlined" id="info-icon">info</span></strong><br>
+                                    <p><i>Quando pressionar o botão de <strong>"Iniciar Atendimento"</strong>, o <strong>WhatsApp será aberto com uma mensagem pronta</strong>, utilizando todos os dados preenchidos acima.</i></p>
+                                </span>
                             </div>
                         </div>
                     </div>
